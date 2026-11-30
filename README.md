@@ -2,7 +2,7 @@
 
 Aplicativo Android criado para apoiar inventários patrimoniais por meio da leitura de etiquetas RFID. O projeto organiza o fluxo de importação dos dados, seleção de loja e setor, leitura dos itens e exportação do resultado.
 
-> Projeto em desenvolvimento. A integração completa de leitura depende de equipamento RFID compatível e da biblioteca fornecida pelo fabricante.
+> Projeto entregue ao Novo Atacarejo (via SmartRaker, 2025–2026). A leitura real depende do leitor RFID e da biblioteca do fabricante, que não estão neste repositório.
 
 ## Problema
 
@@ -96,4 +96,4 @@ No Windows, utilize `gradlew.bat assembleDebug`.
 
 ## Status
 
-Em desenvolvimento e sujeito a ajustes conforme os testes com o equipamento.
+Entregue e usado pelo cliente nos inventários patrimoniais. Melhorias possíveis estão em "Próximos passos".
